@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cat.tecnocampus.exam25students.Exam25StudentsTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.284 s -- in cat.tecnocampus.exam25students.Exam25StudentsTests

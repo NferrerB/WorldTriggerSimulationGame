@@ -1,0 +1,974 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.167" tests="12" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/test-classes:/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/classes:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.8/spring-boot-starter-data-jpa-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.8/spring-boot-starter-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot/3.5.8/spring-boot-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.8/spring-boot-autoconfigure-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.8/spring-boot-starter-logging-3.5.8.jar:/Users/raulf/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/Users/raulf/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/Users/raulf/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/Users/raulf/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/Users/raulf/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/Users/raulf/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/raulf/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.8/spring-boot-starter-jdbc-3.5.8.jar:/Users/raulf/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar:/Users/raulf/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/Users/raulf/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/Users/raulf/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/raulf/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/raulf/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/Users/raulf/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/Users/raulf/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/Users/raulf/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/Users/raulf/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/Users/raulf/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/Users/raulf/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/raulf/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/raulf/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/raulf/.m2/repository/org/springframework/data/spring-data-jpa/3.5.6/spring-data-jpa-3.5.6.jar:/Users/raulf/.m2/repository/org/springframework/data/spring-data-commons/3.5.6/spring-data-commons-3.5.6.jar:/Users/raulf/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/Users/raulf/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/Users/raulf/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/Users/raulf/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.8/spring-boot-starter-web-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.8/spring-boot-starter-json-3.5.8.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.8/spring-boot-starter-tomcat-3.5.8.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/Users/raulf/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/Users/raulf/.m2/repository/io/micrometer/micrometer-observation/1.15.6/micrometer-observation-1.15.6.jar:/Users/raulf/.m2/repository/io/micrometer/micrometer-commons/1.15.6/micrometer-commons-1.15.6.jar:/Users/raulf/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/Users/raulf/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.8/spring-boot-starter-test-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-test/3.5.8/spring-boot-test-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.8/spring-boot-test-autoconfigure-3.5.8.jar:/Users/raulf/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/raulf/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/Users/raulf/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/Users/raulf/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/Users/raulf/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/Users/raulf/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/Users/raulf/.m2/repository/org/assertj/assertj-core/3.27.6/assertj-core-3.27.6.jar:/Users/raulf/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/Users/raulf/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/Users/raulf/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/raulf/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/Users/raulf/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/Users/raulf/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/Users/raulf/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar:/Users/raulf/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/raulf/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/Users/raulf/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/Users/raulf/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/raulf/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/Users/raulf/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:/Users/raulf/.m2/repository/io/rest-assured/spring-mock-mvc/5.5.6/spring-mock-mvc-5.5.6.jar:/Users/raulf/.m2/repository/io/rest-assured/rest-assured/5.5.6/rest-assured-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy/4.0.29/groovy-4.0.29.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy-xml/4.0.29/groovy-xml-4.0.29.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/Users/raulf/.m2/repository/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/raulf/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/raulf/.m2/repository/io/rest-assured/json-path/5.5.6/json-path-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy-json/4.0.29/groovy-json-4.0.29.jar:/Users/raulf/.m2/repository/io/rest-assured/rest-assured-common/5.5.6/rest-assured-common-5.5.6.jar:/Users/raulf/.m2/repository/io/rest-assured/xml-path/5.5.6/xml-path-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/Users/raulf/.m2/repository/io/rest-assured/spring-commons/5.5.6/spring-commons-5.5.6.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.5.8/spring-boot-starter-validation-3.5.8.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/Users/raulf/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar:/Users/raulf/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:"/>
+    <property name="java.vm.vendor" value="Amazon.com Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="APPLICATION_NAME" value="exam25Students"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="/Users/raulf/Library/Java/JavaVirtualMachines/corretto-21.0.6/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/surefire/surefirebooter-20260112120859954_3.jar /Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/surefire 2026-01-12T12-08-59_846-jvmRun1 surefire-20260112120859954_1tmp surefire_0-20260112120859954_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/test-classes:/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/classes:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.8/spring-boot-starter-data-jpa-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.8/spring-boot-starter-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot/3.5.8/spring-boot-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.8/spring-boot-autoconfigure-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.8/spring-boot-starter-logging-3.5.8.jar:/Users/raulf/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/Users/raulf/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/Users/raulf/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/Users/raulf/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/Users/raulf/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/Users/raulf/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/raulf/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.8/spring-boot-starter-jdbc-3.5.8.jar:/Users/raulf/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar:/Users/raulf/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/Users/raulf/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/Users/raulf/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/raulf/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/raulf/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/Users/raulf/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/Users/raulf/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/Users/raulf/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/Users/raulf/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/Users/raulf/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/Users/raulf/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/Users/raulf/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/raulf/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/raulf/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/raulf/.m2/repository/org/springframework/data/spring-data-jpa/3.5.6/spring-data-jpa-3.5.6.jar:/Users/raulf/.m2/repository/org/springframework/data/spring-data-commons/3.5.6/spring-data-commons-3.5.6.jar:/Users/raulf/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/Users/raulf/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/Users/raulf/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/Users/raulf/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.8/spring-boot-starter-web-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.8/spring-boot-starter-json-3.5.8.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar:/Users/raulf/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.8/spring-boot-starter-tomcat-3.5.8.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/Users/raulf/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/Users/raulf/.m2/repository/io/micrometer/micrometer-observation/1.15.6/micrometer-observation-1.15.6.jar:/Users/raulf/.m2/repository/io/micrometer/micrometer-commons/1.15.6/micrometer-commons-1.15.6.jar:/Users/raulf/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/Users/raulf/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.8/spring-boot-starter-test-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-test/3.5.8/spring-boot-test-3.5.8.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.8/spring-boot-test-autoconfigure-3.5.8.jar:/Users/raulf/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/raulf/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/Users/raulf/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/Users/raulf/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/Users/raulf/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/Users/raulf/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/Users/raulf/.m2/repository/org/assertj/assertj-core/3.27.6/assertj-core-3.27.6.jar:/Users/raulf/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/Users/raulf/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/Users/raulf/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/raulf/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/Users/raulf/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/Users/raulf/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/Users/raulf/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/Users/raulf/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar:/Users/raulf/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/raulf/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/Users/raulf/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/Users/raulf/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/raulf/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/Users/raulf/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/Users/raulf/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:/Users/raulf/.m2/repository/io/rest-assured/spring-mock-mvc/5.5.6/spring-mock-mvc-5.5.6.jar:/Users/raulf/.m2/repository/io/rest-assured/rest-assured/5.5.6/rest-assured-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy/4.0.29/groovy-4.0.29.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy-xml/4.0.29/groovy-xml-4.0.29.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/Users/raulf/.m2/repository/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.jar:/Users/raulf/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/raulf/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/raulf/.m2/repository/io/rest-assured/json-path/5.5.6/json-path-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/groovy/groovy-json/4.0.29/groovy-json-4.0.29.jar:/Users/raulf/.m2/repository/io/rest-assured/rest-assured-common/5.5.6/rest-assured-common-5.5.6.jar:/Users/raulf/.m2/repository/io/rest-assured/xml-path/5.5.6/xml-path-5.5.6.jar:/Users/raulf/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/Users/raulf/.m2/repository/io/rest-assured/spring-commons/5.5.6/spring-commons-5.5.6.jar:/Users/raulf/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.5.8/spring-boot-starter-validation-3.5.8.jar:/Users/raulf/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/Users/raulf/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar:/Users/raulf/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/raulf"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/Users/raulf/Library/Java/JavaVirtualMachines/corretto-21.0.6/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB/target/surefire/surefirebooter-20260112120859954_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.6+7-LTS"/>
+    <property name="user.name" value="raulf"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Corretto-21.0.6.7.1"/>
+    <property name="localRepository" value="/Users/raulf/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-21/issues/"/>
+    <property name="java.io.tmpdir" value="/var/folders/ds/sfbfl16n3_d7h0gvsz89br080000gp/T/"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="/Users/raulf/Documents/MOBILE/Test/finalexam25-NferrerB"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="89042"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/raulf/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Amazon.com Inc."/>
+    <property name="java.vm.version" value="21.0.6+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+    <property name="LOGGED_APPLICATION_NAME" value="[exam25Students] "/>
+  </properties>
+  <testcase name="shouldGetProductsByCategory_Phones" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.038">
+    <system-out><![CDATA[2026-01-12T12:09:03.816+01:00  INFO 89042 --- [exam25Students] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cat.tecnocampus.exam25students.api.ShopControllerTest]: ShopControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-01-12T12:09:03.820+01:00  INFO 89042 --- [exam25Students] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cat.tecnocampus.exam25students.Exam25StudentsApplication for test class cat.tecnocampus.exam25students.api.ShopControllerTest
+2026-01-12T12:09:03.826+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldGetProductsByCategory_Phones]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.826+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(2012461887<open>)] for JPA transaction
+2026-01-12T12:09:03.826+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@42b2a977]
+2026-01-12T12:09:03.835+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.847+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.848+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.854+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?)
+Hibernate: 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?)
+2026-01-12T12:09:03.863+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.864+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(2012461887<open>)]
+2026-01-12T12:09:03.864+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(2012461887<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnEmptyListForNonExistentCategory" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.011">
+    <system-out><![CDATA[2026-01-12T12:09:03.866+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldReturnEmptyListForNonExistentCategory]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.866+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(1324702374<open>)] for JPA transaction
+2026-01-12T12:09:03.866+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@347544b7]
+2026-01-12T12:09:03.868+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.875+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.875+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(1324702374<open>)]
+2026-01-12T12:09:03.876+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(1324702374<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldAddCategoryToProduct" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.017">
+    <system-out><![CDATA[2026-01-12T12:09:03.878+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldAddCategoryToProduct]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.878+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(593210287<open>)] for JPA transaction
+2026-01-12T12:09:03.878+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@88b9cf]
+2026-01-12T12:09:03.880+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(593210287<open>)] for JPA transaction
+2026-01-12T12:09:03.880+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.882+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.883+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(593210287<open>)] for JPA transaction
+2026-01-12T12:09:03.883+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.883+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.884+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+Hibernate: 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+2026-01-12T12:09:03.885+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(593210287<open>)] for JPA transaction
+2026-01-12T12:09:03.885+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.893+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.894+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(593210287<open>)]
+2026-01-12T12:09:03.894+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(593210287<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldGetProductsByCategory_Books" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.015">
+    <system-out><![CDATA[2026-01-12T12:09:03.896+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldGetProductsByCategory_Books]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.896+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(655053439<open>)] for JPA transaction
+2026-01-12T12:09:03.897+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@23ba044f]
+2026-01-12T12:09:03.899+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.900+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.901+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.903+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?)
+Hibernate: 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?)
+2026-01-12T12:09:03.909+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.909+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(655053439<open>)]
+2026-01-12T12:09:03.909+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(655053439<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldAddMultipleCategoriesToProduct" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.006">
+    <system-out><![CDATA[2026-01-12T12:09:03.911+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldAddMultipleCategoriesToProduct]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.911+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(1242586395<open>)] for JPA transaction
+2026-01-12T12:09:03.911+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@4b85a64]
+2026-01-12T12:09:03.912+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1242586395<open>)] for JPA transaction
+2026-01-12T12:09:03.913+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.913+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.913+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1242586395<open>)] for JPA transaction
+2026-01-12T12:09:03.913+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.913+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.914+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+Hibernate: 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+2026-01-12T12:09:03.915+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1242586395<open>)] for JPA transaction
+2026-01-12T12:09:03.915+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.916+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.916+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(1242586395<open>)]
+2026-01-12T12:09:03.916+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(1242586395<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturn404WhenCategoryNotFound" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.008">
+    <system-out><![CDATA[2026-01-12T12:09:03.918+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldReturn404WhenCategoryNotFound]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.918+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(1248946803<open>)] for JPA transaction
+2026-01-12T12:09:03.918+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@55fee98a]
+2026-01-12T12:09:03.920+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1248946803<open>)] for JPA transaction
+2026-01-12T12:09:03.920+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.920+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.921+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1248946803<open>)] for JPA transaction
+2026-01-12T12:09:03.921+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.921+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.924+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.924+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(1248946803<open>)]
+2026-01-12T12:09:03.924+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(1248946803<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldGetProductsByCategory_SmartPhones" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.011">
+    <system-out><![CDATA[2026-01-12T12:09:03.926+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldGetProductsByCategory_SmartPhones]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.926+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(1830836401<open>)] for JPA transaction
+2026-01-12T12:09:03.926+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@787168e8]
+2026-01-12T12:09:03.929+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.932+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?)
+Hibernate: 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?)
+2026-01-12T12:09:03.936+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.936+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(1830836401<open>)]
+2026-01-12T12:09:03.936+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(1830836401<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturn404WhenProductNotFound" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.007">
+    <system-out><![CDATA[2026-01-12T12:09:03.937+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldReturn404WhenProductNotFound]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.937+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(993957908<open>)] for JPA transaction
+2026-01-12T12:09:03.938+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@239629ed]
+2026-01-12T12:09:03.939+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(993957908<open>)] for JPA transaction
+2026-01-12T12:09:03.939+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.939+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.943+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.943+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(993957908<open>)]
+2026-01-12T12:09:03.943+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(993957908<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldNotDuplicateCategoryWhenAddedTwice" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.011">
+    <system-out><![CDATA[2026-01-12T12:09:03.945+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldNotDuplicateCategoryWhenAddedTwice]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.945+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(475504913<open>)] for JPA transaction
+2026-01-12T12:09:03.945+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@2cef365b]
+2026-01-12T12:09:03.947+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(475504913<open>)] for JPA transaction
+2026-01-12T12:09:03.947+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.947+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.948+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(475504913<open>)] for JPA transaction
+2026-01-12T12:09:03.948+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.948+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.949+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+Hibernate: 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+2026-01-12T12:09:03.949+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(475504913<open>)] for JPA transaction
+2026-01-12T12:09:03.950+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.954+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.955+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(475504913<open>)]
+2026-01-12T12:09:03.955+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(475504913<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldGetProductsByCategory_Electronics" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.01">
+    <system-out><![CDATA[2026-01-12T12:09:03.957+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldGetProductsByCategory_Electronics]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.957+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(869697643<open>)] for JPA transaction
+2026-01-12T12:09:03.957+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@6208a618]
+2026-01-12T12:09:03.959+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.960+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.960+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.960+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.960+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.961+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+Hibernate: 
+    select
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category s1_0 
+    where
+        s1_0.parent_name=?
+2026-01-12T12:09:03.962+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?, ?, ?, ?, ?, ?)
+2026-01-12T12:09:03.965+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.966+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(869697643<open>)]
+2026-01-12T12:09:03.966+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(869697643<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldAddCategoryFromDifferentHierarchy" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.006">
+    <system-out><![CDATA[2026-01-12T12:09:03.967+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldAddCategoryFromDifferentHierarchy]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.967+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(1879027053<open>)] for JPA transaction
+2026-01-12T12:09:03.968+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@17b65876]
+2026-01-12T12:09:03.969+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1879027053<open>)] for JPA transaction
+2026-01-12T12:09:03.969+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.970+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        p1_0.id=?
+2026-01-12T12:09:03.970+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1879027053<open>)] for JPA transaction
+2026-01-12T12:09:03.970+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.970+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name 
+    from
+        category c1_0 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.971+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+Hibernate: 
+    select
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name 
+    from
+        product_category c1_0 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.product_id=?
+2026-01-12T12:09:03.971+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Found thread-bound EntityManager [SessionImpl(1879027053<open>)] for JPA transaction
+2026-01-12T12:09:03.971+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Participating in existing transaction
+2026-01-12T12:09:03.973+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.973+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(1879027053<open>)]
+2026-01-12T12:09:03.973+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(1879027053<open>)] after transaction
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnEmptyListForCategoryWithNoProducts" classname="cat.tecnocampus.exam25students.api.ShopControllerTest" time="0.007">
+    <system-out><![CDATA[2026-01-12T12:09:03.976+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Creating new transaction with name [cat.tecnocampus.exam25students.api.ShopControllerTest.shouldReturnEmptyListForCategoryWithNoProducts]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-01-12T12:09:03.976+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Opened new EntityManager [SessionImpl(269049237<open>)] for JPA transaction
+2026-01-12T12:09:03.976+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@3e909075]
+2026-01-12T12:09:03.978+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        c1_0.name,
+        c1_0.parent_name,
+        s1_0.parent_name,
+        s1_0.name 
+    from
+        category c1_0 
+    left join
+        category s1_0 
+            on c1_0.name=s1_0.parent_name 
+    where
+        c1_0.name=?
+2026-01-12T12:09:03.980+01:00 DEBUG 89042 --- [exam25Students] [           main] org.hibernate.SQL                        : 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?)
+Hibernate: 
+    select
+        distinct p1_0.id,
+        c1_0.product_id,
+        c1_1.name,
+        c1_1.parent_name,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    join
+        product_category c1_0 
+            on p1_0.id=c1_0.product_id 
+    join
+        category c1_1 
+            on c1_1.name=c1_0.category_name 
+    where
+        c1_0.category_name in (?)
+2026-01-12T12:09:03.981+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Initiating transaction rollback
+2026-01-12T12:09:03.981+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Rolling back JPA transaction on EntityManager [SessionImpl(269049237<open>)]
+2026-01-12T12:09:03.982+01:00 DEBUG 89042 --- [exam25Students] [           main] o.s.orm.jpa.JpaTransactionManager        : Closing JPA EntityManager [SessionImpl(269049237<open>)] after transaction
+]]></system-out>
+  </testcase>
+</testsuite>
